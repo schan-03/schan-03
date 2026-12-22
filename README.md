@@ -17,7 +17,7 @@ Hello there! I'm Sean Chan 👋<br><br>
 I'm a **Data Science Master's student at Boston University** with a background in Finance and Business Analytics. I specialize in bridging the gap between technical data solutions and actionable business strategy.<br><br>
 - 🔭 **Currently working on:** MS Data Science @ Boston University, NLP projects and improving my coding skills!<br>
 - 🌱 **Currently learning:** Advanced machine learning algorithms and MS Azure!<br>
-- 💼 **Background:** BS Finance & BS Business Analytics (Iowa State University).<br>
+- 💼 **Background:** BS Finance & BS Business Analytics (Iowa State University), and MS Data Science (Boston University)!<br>
 - 💬 **Ask me about:** Taxes, fun projects I've been working on, or my time studying in Seoul!<br><br>
 
 Email: schanhs03 (AT) gmail (DOT) com
